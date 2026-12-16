@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Glass body with a thin bright rim -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#38FFFFFF"
+                android:endColor="#14FFFFFF" />
+            <stroke
+                android:width="1dp"
+                android:color="#59FFFFFF" />
+            <corners android:radius="34dp" />
+        </shape>
+    </item>
+
+    <!-- Soft light reflection on the top half -->
+    <item
+        android:left="14dp"
+        android:right="14dp"
+        android:top="1dp"
+        android:bottom="34dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#33FFFFFF"
+                android:endColor="#00FFFFFF" />
+            <corners android:radius="30dp" />
+        </shape>
+    </item>
+</layer-list>
